@@ -1,0 +1,27 @@
+
+[theme]
+base = "light"
+
+# Main colours
+primaryColor = "#7965E8"
+backgroundColor = "#F8F7FC"
+secondaryBackgroundColor = "#EEEBF8"
+textColor = "#29263D"
+
+# Font
+font = "sans-serif"
+
+# Rounded elements
+baseRadius = "large"
+buttonRadius = "large"
+
+# Borders
+showWidgetBorder = true
+borderColor = "#E2DEF0"
+
+
+# Sidebar colours
+[theme.sidebar]
+backgroundColor = "#F0EDF9"
+secondaryBackgroundColor = "#E8E3F5"
+textColor = "#29263D"
