@@ -1,8 +1,8 @@
-# BidScope
+# NC Tender Desk
 
 **AI-Powered Tender Intelligence and Document Analysis Platform**
 
-BidScope is an AI-powered application designed to help organisations manage, understand and analyse tender documents.
+NC Tender Desk is an AI-powered application designed to help organisations manage, understand and analyse tender documents.
 
 Employees will be able to upload tender documents, retrieve relevant information and ask questions through an intelligent AI assistant.
 
@@ -40,7 +40,7 @@ To simplify tender analysis through intelligent document processing, information
 ## Planned Architecture
 
 ```text
-BidScope/
+NC Tender Desk/
 ├── app/
 │   ├── api/
 │   ├── core/

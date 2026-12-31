@@ -235,7 +235,7 @@ if st.session_state.document_notice:
 
 with st.sidebar:
 
-    # BUILT-IN BIDScope BRANDING
+    # BUILT-IN NC TENDER DESK BRANDING
 
     # st.markdown("""
     # <div class="brand-container">
